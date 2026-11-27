@@ -1,15 +1,23 @@
 # PK_Disparity_Extender
-Implementacija Disparity Extender algoritma.
 
-Algoritam pronalazi kutove na kojima dolazi do velike promjene u udaljenosti izmjerene lidarom te se pretpostavlja da ta promjena označava rub prepreke.
-Smjer vozila je određen kao smjer najveće udaljenosti do prepreke nakon proširivanja prepreka za širinu vozila.
+Implementacija **Disparity Extender** algoritma za autonomnu vožnju i izbjegavanje prepreka.
 
-Dodatno brzina vozila je proporcionalna udaljenosti od prepreke u novom smjeru kretanja.
+## Pregled algoritma
 
+Algoritam pronalazi kutove pri kojima dolazi do velike promjene u udaljenosti izmjerenoj LiDAR-om te se pretpostavlja da ta promjena označava rub prepreke. Smjer kretanja vozila određuje se kao smjer najveće udaljenosti do prepreke nakon proširivanja prepreka za širinu vozila.
 
-# Pokretanje
-Pokretanje simulatora:
+Dodatno, brzina vozila proporcionalna je udaljenosti do prepreke u odabranom smjeru kretanja.
+
+## Pokretanje
+
+### 1. Pokretanje simulatora
+
+```bash
 ros2 launch f1tenth_gym_ros gym_bridge_launch.py config:=/sim_ws/config/sim_config.yaml
+```
 
-Pokretanje Disparity Extender algoritma
+### 2. Pokretanje Disparity Extender algoritma
+
+```bash
 ros2 launch pk_disparity_extended launch_disparity_extended.py
+```
