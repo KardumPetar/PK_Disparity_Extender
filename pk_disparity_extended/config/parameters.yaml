@@ -1,0 +1,8 @@
+reactive_node:
+  ros__parameters:
+    speed: 1.0
+    max_range: 8.0
+    clearance: 0.18
+    
+    disparity: 0.1             # [m]   jump that counts as an edge
+    max_steer: 0.34            # [rad] steering limit of the car
